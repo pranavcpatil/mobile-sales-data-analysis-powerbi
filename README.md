@@ -41,12 +41,13 @@ This project focuses on analyzing mobile sales data using Power BI to extract me
 ---
 
 ## 📷 Dashboard Preview
-![Dashboard Screenshot](images/dashboard_screenshot.png)
+![Dashboard Screenshot]<img width="1332" height="768" alt="dashboard_screenshot" src="https://github.com/user-attachments/assets/702ebc24-f684-412d-8a41-9905f5f8c6a3" />
 
 ---
 
 ## 📄 Project Report
-[Download Report](report/Mobile_Sales_Report.pdf)
+[Download Report][Mobile_Sales_Report.pdf](https://github.com/user-attachments/files/27082634/Mobile_Sales_Report.pdf)
+
 
 ---
 
